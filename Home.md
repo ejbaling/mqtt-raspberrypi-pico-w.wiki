@@ -6,12 +6,12 @@ A file in the project's root directory that stores clear text credentials such a
 ```{
   "mqtt": {
     "host": "10.0.0.120",
-    "username": "mqtt-user",
-    "password": "Ng7tov!KhVv3"
+    "username": "your-mqtt-user",
+    "password": "your-mqtt-password"
   },
   "wifi": {
-    "ssid": "SPARK-U77QV8",
-    "password": "DFLEE6YMVV"
+    "ssid": "your-wifi-ssid",
+    "password": "your-wifi-password"
   }
 }```
 
