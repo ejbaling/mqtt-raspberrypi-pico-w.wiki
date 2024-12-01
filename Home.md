@@ -1,5 +1,8 @@
 Welcome to the mqtt-raspberrypi-pico-w wiki!
 
+## Setting up the Pico W for MQTT
+https://core-electronics.com.au/guides/getting-started-with-mqtt-on-raspberry-pi-pico-w-connect-to-the-internet-of-things/
+
 ## secrets.json
 A file in the project's root directory that stores clear text credentials such as username, password and wifi access. Not in github, saved in computer and the board. Create a separate credentials for use in this project, do not use your existing credentials.
 ```
