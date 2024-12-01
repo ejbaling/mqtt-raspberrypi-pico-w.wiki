@@ -15,3 +15,8 @@ A file in the project's root directory that stores clear text credentials such a
   }
 }
 ```
+
+## How to run
+1. Insert the Raspberry Pi Pico USB to your PC.
+2. Open Thonny IDE
+2.  
