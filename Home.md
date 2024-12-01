@@ -5,7 +5,7 @@ https://core-electronics.com.au/guides/getting-started-with-mqtt-on-raspberry-pi
 Note: This will create the lib folder in Pico W. You don't have to worry about this not included in your repository.
 
 ## secrets.json
-A file in the project's root directory that stores clear text credentials such as username, password and wifi access. Not in github, saved in computer and the board. Create a separate credentials for use in this project, do not use your existing credentials.
+A file in the project's root directory that stores clear text credentials such as username, password and wifi access (will only work with 2.4 GHz WiFi). Create a separate credentials for use in this project, do not use your existing credentials.
 ```
 {
   "mqtt": {
