@@ -30,3 +30,14 @@ A file in the project's root directory that stores clear text credentials such a
 7. Enter [/sh/water-pump] in "Topic to subscribe to" field.
 8. Click START LISTENING. You should be able to see posted messages from Pico W.
 
+## sonarqube
+Add a new project in your sonarqube server
+
+Download the scanner and add the extracted folder to the root directory.
+
+Run the scanner. Use the token saved in Bitwarden.
+```
+C:\src\mqtt-raspberrypi-pico-w>.\sonar-scanner-6.2.1.4610-windows-x64\bin\sonar-scanner.bat -D"sonar.projectKey=mqtt-raspberrypi-pico-w" -D"sonar.sources=src" -D"sonar.host.url=https://your-sonarqube-server" -D"sonar.token=your-token"
+```
+
+
