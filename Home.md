@@ -37,7 +37,7 @@ Download the scanner and add the extracted folder to the root directory.
 
 Run the scanner. Use the token saved in Bitwarden.
 ```
-C:\src\mqtt-raspberrypi-pico-w>.\sonar-scanner-6.2.1.4610-windows-x64\bin\sonar-scanner.bat -D"sonar.projectKey=mqtt-raspberrypi-pico-w" -D"sonar.sources=src" -D"sonar.host.url=https://your-sonarqube-server" -D"sonar.token=your-token"
+C:\src\mqtt-raspberrypi-pico-w>.\sonar-scanner-6.2.1.4610-windows-x64\bin\sonar-scanner.bat -D"sonar.projectKey=mqtt-raspberrypi-pico-w" -D"sonar.sources=src" -D"sonar.host.url=https://your.sonarqube-server.com" -D"sonar.token=your-token"
 ```
 
 
