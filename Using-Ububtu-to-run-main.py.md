@@ -1,3 +1,6 @@
+## References
+* https://www.instructables.com/Getting-Started-With-REPL-on-Raspberry-Pi-Pico-Usi/
+
 ## Operating System: Ubuntu 23.10 (Mantic Minotaur)
 
 ## Install rshell
