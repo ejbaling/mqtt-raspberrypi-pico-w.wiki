@@ -1,4 +1,5 @@
 ## References
+* https://github.com/dhylands/rshell
 * https://youtu.be/udI-dNcI18Y?si=qyq8lCe3PHDoBz4F
 * https://www.instructables.com/Getting-Started-With-REPL-on-Raspberry-Pi-Pico-Usi/
 
