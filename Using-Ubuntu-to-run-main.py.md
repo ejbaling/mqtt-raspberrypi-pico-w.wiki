@@ -8,6 +8,12 @@
 ## Download the correct MicroPython UF2 file for your board
 Connect the micro-usb cable to the Raspberry Pico W. Press the bootsel button before inserting the other end of the cable to the server's USB port.
 
+Run the command if the pico is detected
+```
+lsusb
+```
+Look for "Raspberry Pi RP2 Boot"
+
 Run the command to identify the device
 ```
 lsblk
