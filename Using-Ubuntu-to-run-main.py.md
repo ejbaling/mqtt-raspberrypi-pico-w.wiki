@@ -5,6 +5,21 @@
 
 ## Operating System: Ubuntu 23.10 (Mantic Minotaur)
 
+## Download the correct MicroPython UF2 file for your board
+Connect the micro-usb cable to the Raspberry Pico W. Press the bootsel button before inserting the other end of the cable to the server's USB port.
+
+Run the command to identify the device
+```
+lsblk
+```
+Create the directory for the mount point and mount the device
+```
+sudo mkdir /mnt/pico
+sudo mount /dev/sdc1 /mnt/pico
+```
+Copy the UF2 file to the pico
+
+
 ## Install rshell
 ```
 sudo apt install pyboard-rshell
