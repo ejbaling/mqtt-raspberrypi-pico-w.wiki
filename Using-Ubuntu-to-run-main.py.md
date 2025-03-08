@@ -2,6 +2,7 @@
 * https://github.com/dhylands/rshell
 * https://youtu.be/udI-dNcI18Y?si=qyq8lCe3PHDoBz4F
 * https://www.instructables.com/Getting-Started-With-REPL-on-Raspberry-Pi-Pico-Usi/
+* https://core-electronics.com.au/videos/raspberry-pi-pico-how-to-flash-a-micropython-script-with-rshell
 
 ## Operating System: Ubuntu 23.10 (Mantic Minotaur)
 
