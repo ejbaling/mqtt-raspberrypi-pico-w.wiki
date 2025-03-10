@@ -36,3 +36,15 @@ Under linux, the USB serial ports are owned by root and typically have a group o
 ```
 sudo usermod -a -G dialout $USER
 ```
+
+## Access the Pico Board
+```
+sudo rshell
+```
+Type `help` for available commands
+
+Copy main.py and secrets.json (including all required libraries) to the root directory
+```
+ls -l /pyboard
+cp main.py secrets.json /pyboard
+```
