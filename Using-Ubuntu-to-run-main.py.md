@@ -71,7 +71,8 @@ Copy main.py and secrets.json (including all required libraries) to the root dir
 mkdir /pyboard/lib
 mkdir /pyboard/lib/micropython_umqtt.simple-1.3.4.dist-info
 mkdir /pyboard/lib/umqtt
-cp rpi-pico-w/lib/micropython_umqtt.simple-1.3.4.dist-info/. /pyboard/lib/micropython_umqtt.simple-1.3.4.dist-info
+cp rpi-pico-w/lib/micropython_umqtt.simple-1.3.4.dist-info/METADATA.py /pyboard/lib/micropython_umqtt.simple-1.3.4.dist-info
+cp rpi-pico-w/lib/micropython_umqtt.simple-1.3.4.dist-info/RECORD.py /pyboard/lib/micropython_umqtt.simple-1.3.4.dist-info
 cp rpi-pico-w/lib/umqtt/simple.py /pyboard/lib/umqtt
 cp rpi-pico-w/main.py /pyboard
 cp rpi-pico-w/secrets.json /pyboard
