@@ -41,8 +41,8 @@ From your windows computer run
 scp RPI_PICO_W-20241129-v1.24.1.uf2 emmanuel@<ip-address>:/home/emmanuel
 scp C:\src\mqtt-raspberrypi-pico-w\lib\micropython_umqtt.simple-1.3.4.dist-info\*.py emmanuel@<ip-address>:/home/emmanuel/rpi-pico-w/lib/micropython_umqtt.simple-1.3.4.dist-info
 scp C:\src\mqtt-raspberrypi-pico-w\lib\umqtt\simple.py emmanuel@<ip-address>:/home/emmanuel/rpi-pico-w/lib/umqtt
-scp C:\src\mqtt-raspberrypi-pico-w\main.py emmanuel@10.118.48.1:/home/emmanuel/rpi-pico-w
-scp C:\src\mqtt-raspberrypi-pico-w\secrets.json emmanuel@10.118.48.1:/home/emmanuel/rpi-pico-w
+scp C:\src\mqtt-raspberrypi-pico-w\main.py emmanuel@<ip-address>:/home/emmanuel/rpi-pico-w
+scp C:\src\mqtt-raspberrypi-pico-w\secrets.json emmanuel@<ip-address>:/home/emmanuel/rpi-pico-w
 ```
 
 ssh to the remote machine. From your home directory where the UF2 file is located, copy the UF2 file to Pico W.
