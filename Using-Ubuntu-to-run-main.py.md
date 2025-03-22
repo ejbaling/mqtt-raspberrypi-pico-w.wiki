@@ -24,8 +24,18 @@ Create the directory for the mount point and mount the device
 sudo mkdir /mnt/pico
 sudo mount /dev/sdc1 /mnt/pico
 ```
-Copy the UF2 file to the pico
+Download the MicroPython UF2 file from this page https://micropython.org/download/RPI_PICO/
 
+Transfer file to remote ubuntu machine where your RPI Pico W is connected.
+From your windows computer run
+```
+scp RPI_PICO_W-20241129-v1.24.1.uf2 emmanuel@<ip-address>:/home/emmanuel/
+```
+
+ssh to the remote machine. From your home directory where the UF2 file is located, copy the UF2 file to Pico W.
+```
+cp RPI_PICO_W-20241129-v1.24.1.uf2 /mnt/pico
+```
 
 ## Install rshell
 ```
