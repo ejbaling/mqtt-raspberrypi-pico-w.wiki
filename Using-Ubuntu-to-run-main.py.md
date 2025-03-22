@@ -24,17 +24,30 @@ Create the directory for the mount point and mount the device
 sudo mkdir /mnt/pico
 sudo mount /dev/sdc1 /mnt/pico
 ```
+
+Create directories in the remote computer's home directory.
+```
+mkdir rpi-pico-w
+mkdir rpi-pico-w/lib
+mkdir rpi-pico-w/lib/micropython_umqtt.simple-1.3.4.dist-info
+mkdir rpi-pico-w/lib/umqtt
+```
+
 Download the MicroPython UF2 file from this page https://micropython.org/download/RPI_PICO/
 
 Transfer file to remote ubuntu machine where your RPI Pico W is connected.
 From your windows computer run
 ```
-scp RPI_PICO_W-20241129-v1.24.1.uf2 emmanuel@<ip-address>:/home/emmanuel/
+scp RPI_PICO_W-20241129-v1.24.1.uf2 emmanuel@<ip-address>:/home/emmanuel
+scp C:\src\mqtt-raspberrypi-pico-w\lib\micropython_umqtt.simple-1.3.4.dist-info\*.py emmanuel@<ip-address>:/home/emmanuel/rpi-pico-w/lib/micropython_umqtt.simple-1.3.4.dist-info
+scp C:\src\mqtt-raspberrypi-pico-w\lib\umqtt\simple.py emmanuel@<ip-address>:/home/emmanuel/rpi-pico-w/lib/umqtt
+scp C:\src\mqtt-raspberrypi-pico-w\main.py emmanuel@10.118.48.1:/home/emmanuel/rpi-pico-w
+scp C:\src\mqtt-raspberrypi-pico-w\secrets.json emmanuel@10.118.48.1:/home/emmanuel/rpi-pico-w
 ```
 
 ssh to the remote machine. From your home directory where the UF2 file is located, copy the UF2 file to Pico W.
 ```
-cp RPI_PICO_W-20241129-v1.24.1.uf2 /mnt/pico
+sudo cp RPI_PICO_W-20241129-v1.24.1.uf2 /mnt/pico
 ```
 
 ## Install rshell
@@ -55,6 +68,11 @@ Type `help` for available commands
 
 Copy main.py and secrets.json (including all required libraries) to the root directory
 ```
-ls -l /pyboard
-cp main.py secrets.json /pyboard
+mkdir /pyboard/lib
+mkdir /pyboard/lib/micropython_umqtt.simple-1.3.4.dist-info
+mkdir /pyboard/lib/umqtt
+cp rpi-pico-w/lib/micropython_umqtt.simple-1.3.4.dist-info/. /pyboard/lib/micropython_umqtt.simple-1.3.4.dist-info
+cp rpi-pico-w/lib/umqtt/simple.py /pyboard/lib/umqtt
+cp rpi-pico-w/main.py /pyboard
+cp rpi-pico-w/secrets.json /pyboard
 ```
