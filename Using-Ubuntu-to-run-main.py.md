@@ -9,6 +9,8 @@
 ## Download the correct MicroPython UF2 file for your board
 Connect the micro-usb cable to the Raspberry Pico W. Press the bootsel button before inserting the other end of the cable to the server's USB port.
 
+_If you are updating the board remotely while it is connected via usb. To get the board in bootloader mode ready for the firmware update, execute machine.bootloader() at the MicroPython REPL. Follow the same steps below._
+
 Run the command if the pico is detected
 ```
 lsusb
