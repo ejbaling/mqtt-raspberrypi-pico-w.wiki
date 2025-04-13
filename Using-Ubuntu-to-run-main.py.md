@@ -82,4 +82,7 @@ Type repl while inside rshell
 ```
 repl
 ```
-
+### Print the string "Hello World!"
+```
+>>>print("Hello World!)
+```
