@@ -82,6 +82,12 @@ Type repl while inside rshell
 ```
 repl
 ```
+### Check what Pico board you have
+```
+from os import uname
+print(uname()[4])
+```
+This will print something like "Raspberry Pi Pico W with RP2040"
 ### Print the string "Hello World!"
 ```
 >>>print("Hello World!)
