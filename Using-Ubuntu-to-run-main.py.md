@@ -86,3 +86,18 @@ repl
 ```
 >>>print("Hello World!)
 ```
+### Toggle onboard LED
+```
+>>>led = Pin(25, (Pin.OUT)
+>>>led.toggle()
+```
+### Get onboard temperature
+```
+>>> from machine import ADC
+>>> from machine import Pin
+>>> temp_sensor = ADC(4)
+>>> adc_value = temp_sensor.read_u16()
+>>> voltage = adc_value * (3.3 / 65535.0)
+>>> temperature_celsius = 27 - (voltage - 0.706) / 0.001721
+>>> print("Internal Temperature:", temperature_celsius, "C")
+```
