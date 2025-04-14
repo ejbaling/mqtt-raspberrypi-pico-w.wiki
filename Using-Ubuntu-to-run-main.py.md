@@ -109,3 +109,7 @@ This will print something like "Raspberry Pi Pico W with RP2040"
 >>> temperature_celsius = 27 - (voltage - 0.706) / 0.001721
 >>> print("Internal Temperature:", temperature_celsius, "C")
 ```
+### Execute main.py inside repl
+```
+>>> exec(open("main.py").read())
+```
