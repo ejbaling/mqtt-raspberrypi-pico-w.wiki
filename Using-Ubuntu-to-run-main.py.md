@@ -122,3 +122,8 @@ picocom /dev/ttyACM0
 ```
 While in picocom, not sure how I got to the repl prompt but here is the screenshot.
 ![Screenshot 2025-04-18 141038](https://github.com/user-attachments/assets/c9bc4262-9ec1-4d60-a043-c5fe4c057dac)
+Use the the command to exit picocom
+```
+ctrl-A
+ctrl-X
+```
