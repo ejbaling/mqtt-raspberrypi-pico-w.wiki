@@ -114,8 +114,8 @@ This will print something like "Raspberry Pi Pico W with RP2040"
 >>> exec(open("main.py").read())
 ```
 
-### Tips & Tricks - yay work or may not
-If you somehow got stucked on "Trying to connect to REPL" when executing rshell. Then execute
+### Tips & Tricks - may work or may not
+If you somehow got stuck on "Trying to connect to REPL" when executing rshell. Then execute
 ```
 fuser -k /dev/ttyACM0
 picocom /dev/ttyACM0
