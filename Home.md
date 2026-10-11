@@ -14,7 +14,9 @@ A file in the project's root directory that stores clear text credentials such a
   "mqtt": {
     "host": "10.0.0.120",
     "username": "your-mqtt-user",
-    "password": "your-mqtt-password"
+    "password": "your-mqtt-password",
+    "clientid": "redwood-iloilo",
+    "tankid": 3
   },
   "wifi": {
     "ssid": "your-wifi-ssid",
